@@ -1,4 +1,4 @@
-/*! ZepOne Tags | Formato: In-Feed (Home) | Site: tribunadonorte | Publicada em: 11/12/2026 18:43 | TAG: in-feed - tribunadonorte | Ref: mxjijo11ng3k */
+/*! ZepOne Tags | Formato: In-Feed (Home) | Site: tribunadonorte | Publicada em: 11/12/2026 18:50 | TAG: in-feed - tribunadonorte | Ref: mxjis8ds6dul */
 /*! Onde roda: home */
 /*! Respeita os bloqueios de URL da AdZep (Organic Tags) */
 if(!((function(){try{var w=window,z=w._zep;try{if(!z&&w.top)z=w.top._zep}catch(e){}if(!z)return 0;var p=w.location.pathname||"/",L=[].concat(z.blacklist||[]);[].concat(z.blockedUrls||[]).forEach(function(b){if(b&&(!b.type||String(b.type).toLowerCase()==="url"))L.push(b.value)});for(var i=0;i<L.length;i++){try{if(L[i]==null||L[i]==="")continue;var r=String(L[i]).replace(/[.+?^${}()|[\]\\]/g,"\\$&").replace(/\*/g,".*");if(new RegExp("^"+r.replace(/\.\*$/,"(/.*)?")+"$").test(p)){(w.AZ_BLOQUEADA=w.AZ_BLOQUEADA||[]).push(L[i]);return 1}}catch(e){}}}catch(e){}return 0})())){
