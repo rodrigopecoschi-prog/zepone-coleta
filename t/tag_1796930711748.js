@@ -1,4 +1,4 @@
-/*! ZepOne Tags | Formato: Top Banner | Site: tribunadonorte | Publicada em: 11/12/2026 09:54 | TAG: Top Banner - tribunadonorte | Ref: mxizn22kxxtj */
+/*! ZepOne Tags | Formato: Top Banner | Site: tribunadonorte | Publicada em: 11/12/2026 10:22 | TAG: Top Banner - tribunadonorte | Ref: mxj0mjo6u3za */
 /*! Respeita os bloqueios de URL da AdZep (Organic Tags) */
 if(!((function(){try{var w=window,z=w._zep;try{if(!z&&w.top)z=w.top._zep}catch(e){}if(!z)return 0;var p=w.location.pathname||"/",L=[].concat(z.blacklist||[]);[].concat(z.blockedUrls||[]).forEach(function(b){if(b&&(!b.type||String(b.type).toLowerCase()==="url"))L.push(b.value)});for(var i=0;i<L.length;i++){try{if(L[i]==null||L[i]==="")continue;var r=String(L[i]).replace(/[.+?^${}()|[\]\\]/g,"\\$&").replace(/\*/g,".*");if(new RegExp("^"+r.replace(/\.\*$/,"(/.*)?")+"$").test(p)){(w.AZ_BLOQUEADA=w.AZ_BLOQUEADA||[]).push(L[i]);return 1}}catch(e){}}}catch(e){}return 0})())){
 ;/* AdZep — tipo de pagina (az_pagetype): home | archive | article
