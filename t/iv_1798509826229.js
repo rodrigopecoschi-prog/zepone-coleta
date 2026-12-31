@@ -1,4 +1,4 @@
-/*! ZepOne Tags | Formato: Intervenção | Site: oplanetatv | Publicada em: 30/12/2026 16:23 | TAG: Intervencao Botao - oplanetatv.clickgratis.com.br | Ref: myaivulz81k3 */
+/*! ZepOne Tags | Formato: Intervenção | Site: oplanetatv | Publicada em: 30/12/2026 22:10 | TAG: Intervencao Botao - oplanetatv.clickgratis.com.br | Ref: myav9whfrrx3 */
 /*! Onde roda: matéria */
 /*! Respeita os bloqueios de URL da AdZep (Organic Tags) */
 if(!((function(){try{var w=window,z=w._zep;try{if(!z&&w.top)z=w.top._zep}catch(e){}if(!z)return 0;var p=w.location.pathname||"/",L=[].concat(z.blacklist||[]);[].concat(z.blockedUrls||[]).forEach(function(b){if(b&&(!b.type||String(b.type).toLowerCase()==="url"))L.push(b.value)});for(var i=0;i<L.length;i++){try{if(L[i]==null||L[i]==="")continue;var r=String(L[i]).replace(/[.+?^${}()|[\]\\]/g,"\\$&").replace(/\*/g,".*");if(new RegExp("^"+r.replace(/\.\*$/,"(/.*)?")+"$").test(p)){(w.AZ_BLOQUEADA=w.AZ_BLOQUEADA||[]).push(L[i]);return 1}}catch(e){}}}catch(e){}return 0})())){
